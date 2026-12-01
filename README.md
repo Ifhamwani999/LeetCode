@@ -25,6 +25,7 @@
 | [0015-3sum](https://github.com/Ifhamwani999/LeetCode/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ifhamwani999/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Ifhamwani999/LeetCode/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Ifhamwani999/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Ifhamwani999/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Ifhamwani999/LeetCode/tree/master/0283-move-zeroes) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ifhamwani999/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -35,6 +36,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Ifhamwani999/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/Ifhamwani999/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
