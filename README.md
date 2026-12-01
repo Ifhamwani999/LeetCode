@@ -15,12 +15,14 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Ifhamwani999/LeetCode/tree/master/0412-fizz-buzz) |
+| [1929-concatenation-of-array](https://github.com/Ifhamwani999/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Array
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ifhamwani999/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Ifhamwani999/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Ifhamwani999/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1929-concatenation-of-array](https://github.com/Ifhamwani999/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
 |  |
 | ------- |
