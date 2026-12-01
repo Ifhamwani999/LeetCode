@@ -6,6 +6,7 @@
 | ------- |
 | [0412-fizz-buzz](https://github.com/Ifhamwani999/LeetCode/tree/master/0412-fizz-buzz) |
 | [2235-add-two-integers](https://github.com/Ifhamwani999/LeetCode/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/Ifhamwani999/LeetCode/tree/master/2469-convert-the-temperature) |
 ## String
 |  |
 | ------- |
