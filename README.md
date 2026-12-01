@@ -6,6 +6,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/Ifhamwani999/LeetCode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Ifhamwani999/LeetCode/tree/master/0412-fizz-buzz) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Ifhamwani999/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Ifhamwani999/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/Ifhamwani999/LeetCode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/Ifhamwani999/LeetCode/tree/master/2469-convert-the-temperature) |
@@ -28,6 +29,7 @@
 | [0238-product-of-array-except-self](https://github.com/Ifhamwani999/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Ifhamwani999/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Ifhamwani999/LeetCode/tree/master/0283-move-zeroes) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Ifhamwani999/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ifhamwani999/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Ifhamwani999/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Ifhamwani999/LeetCode/tree/master/1512-number-of-good-pairs) |
