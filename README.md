@@ -22,6 +22,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Ifhamwani999/LeetCode/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ifhamwani999/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Ifhamwani999/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Ifhamwani999/LeetCode/tree/master/0268-missing-number) |
@@ -49,6 +50,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Ifhamwani999/LeetCode/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/Ifhamwani999/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Ifhamwani999/LeetCode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ifhamwani999/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -64,6 +66,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Ifhamwani999/LeetCode/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/Ifhamwani999/LeetCode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Ifhamwani999/LeetCode/tree/master/0283-move-zeroes) |
 ## Binary Search
